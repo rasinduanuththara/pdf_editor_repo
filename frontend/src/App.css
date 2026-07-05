@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.home {
+  min-height: 100vh;
+  padding: 60px;
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 52px;
+  margin-bottom: 10px;
+}
+
+.home p {
+  color: #555;
+  font-size: 18px;
+}
+
+.tool-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.tool-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.tool-card:hover {
+  transform: translateY(-5px);
+}
+
+.tool-card h2 {
+  margin-bottom: 10px;
+}
+
+.disabled {
+  opacity: 0.5;
+}
+
+@media (max-width: 900px) {
+  .tool-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
+}

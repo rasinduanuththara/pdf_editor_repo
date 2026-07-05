@@ -1,0 +1,53 @@
+.thumbnail-section {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.thumbnail-section h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.thumbnail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.thumbnail-card {
+  width: 160px;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  padding: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.2s ease;
+  text-align: center;
+}
+
+.thumbnail-card:hover {
+  transform: translateY(-4px);
+  border-color: #777;
+}
+
+.thumbnail-card.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.page-label {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.selected-pages {
+  margin-top: 20px;
+  padding: 12px;
+  background: #eef2ff;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+}
